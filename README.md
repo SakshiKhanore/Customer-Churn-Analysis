@@ -1,75 +1,81 @@
-📌 Customer Behaviour & Retention Analysis (Telco Dataset)
+📊 Telco Customer Churn Analysis
 
-🔎 Business Problem
+MySQL | Power BI
 
-Telecom companies face high customer churn. The objective of this project was to identify key churn drivers and uncover high-risk customer segments to support targeted retention strategies.
+🔎 Project Overview
 
-📊 Dataset Overview
+Customer churn is a major challenge in the telecom industry. This project analyzes customer demographics, service usage, contract types, tenure, and billing patterns to identify key churn drivers and uncover high-risk customer segments.
 
-7,032 customers
+The objective was to move beyond overall churn rate and develop actionable insights that support targeted retention strategies.
 
-Demographics, service usage, billing information
+🎯 Business Objective
+
+Identify primary drivers of customer churn
+
+Analyze churn patterns across contract types and tenure
+
+Evaluate the impact of service adoption and pricing on churn
+
+Segment high-risk customers for targeted retention efforts
+
+📊 Dataset Summary
+
+7,032 telecom customers
+
+Features include demographics, contract details, services subscribed, monthly and total charges
 
 Target variable: Churn
 
-🛠 Tools Used
+🛠 Tools & Technologies
 
-MySQL Workbench
+MySQL Workbench – Data validation, aggregation, segmentation
 
-SQL (GROUP BY, CASE statements, segmentation queries)
+SQL – GROUP BY, CASE statements, conditional filtering
 
-📈 Analysis Steps
+Power BI – Interactive dashboard for visualization and insight storytelling
 
-1️⃣ Data Validation
+📈 Key Insights
 
-Verified total customers
+Overall churn rate: 26.58%
 
-Calculated overall churn rate (26.58%)
+Month-to-month contracts show 42.7% churn rate
 
-Checked tenure distribution and billing integrity
+Customers within first 12 months show 47.7% churn rate
 
-2️⃣ Churn Drivers Identified
+Fiber optic users show 41.9% churn rate
 
-Month-to-month contracts → 42.7% churn
+Customers without Online Security churn at 41.8%
 
-First-year customers → 47.7% churn
+🚨 High-Risk Segment Identified
 
-Fiber optic users → 41.9% churn
+Customers with:
 
-No Online Security → 41.8% churn
-
-3️⃣ High-Risk Segment Identification
-
-Segment Criteria:
-
-Month-to-month contract
+Month-to-month contracts
 
 Tenure ≤ 12 months
 
-Fiber optic
+Fiber optic service
 
 No Online Security
 
-Results:
+This segment:
 
-71.9% churn rate
+Has a 71.9% churn rate
 
 Contributes 32% of total churn
 
-Represents ~12% of customers
-
-🎯 Key Insight
-
-A small customer segment drives a disproportionately large share of churn. Targeted retention strategies focused on this group can significantly reduce overall churn.
+Represents only ~12% of total customers
 
 📌 Business Recommendations
 
-Offer discounted long-term contracts for new customers
+Incentivize long-term contracts for new customers
 
 Bundle Online Security with Fiber plans
 
-Improve first-year customer onboarding experience
+Improve onboarding experience for first-year customers
+
+Offer targeted retention campaigns for high-risk segments
 
 🚀 Impact
 
-Identified a high-risk segment responsible for 32% of churn, enabling data-driven retention strategy development.
+Identified a concentrated churn-driving segment responsible for 32% of total attrition, enabling targeted and cost-efficient retention strategy development.
